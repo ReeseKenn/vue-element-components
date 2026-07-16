@@ -1,0 +1,40 @@
+{
+  "name": "@personal/vue-element-components",
+  "version": "0.1.0",
+  "description": "Personal Vue 3 components based on Element Plus",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.umd.cjs",
+  "module": "./dist/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.umd.cjs"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "peerDependencies": {
+    "element-plus": "^2.0.0",
+    "vue": "^3.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.4",
+    "element-plus": "^2.13.5",
+    "vite": "^7.3.1",
+    "vue": "^3.5.30"
+  },
+  "keywords": [
+    "vue",
+    "vue3",
+    "element-plus",
+    "components"
+  ],
+  "license": "MIT"
+}
